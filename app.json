@@ -44,6 +44,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "633cb3f6-d3ee-48c0-ad9f-b10bd5f4ea82"
+      }
+    },
+    "owner": "basurtmart"
   }
 }
