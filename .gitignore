@@ -41,3 +41,8 @@ app-example
 # generated native folders
 /ios
 /android
+
+
+# config files
+firebase-config.json
+google-services.json
